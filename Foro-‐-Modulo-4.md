@@ -1,0 +1,21 @@
+La importancia del diseño en el desarrollo de aplicaciones
+El diseño de una aplicación no debe entenderse únicamente como la selección de colores, imágenes o botones. Desde mi perspectiva, constituye una etapa estratégica porque conecta las necesidades del usuario con la funcionalidad que el equipo de desarrollo debe implementar. La guía de Mobivery explica que el proceso comienza recopilando información, analizando requisitos, investigando referencias, creando mapas de navegación y wireframes, validando la experiencia con el equipo y el cliente, y posteriormente desarrollando y probando la interfaz (Abajo, 2018). Considero que estos pasos son fundamentales porque permiten detectar problemas antes de programar, disminuir cambios costosos y lograr una aplicación más intuitiva.
+Al analizar quién, qué, cuándo, dónde, cómo y por qué intervienen en el diseño, entiendo que el “quién” incluye al usuario, diseñador, desarrollador y cliente; el “qué” corresponde a la experiencia, funciones y contenido; el “cuándo” abarca desde la planificación hasta las pruebas; y el “dónde” depende de los dispositivos y contextos de uso. El “cómo” se relaciona con herramientas de diseño, prototipos, componentes visuales y pruebas, mientras que el “por qué” responde a la necesidad de facilitar las tareas del usuario. Plataformas sin código como Andromo demuestran que las herramientas visuales pueden simplificar la creación de aplicaciones, aunque sigue siendo necesario comprender los principios de diseño para tomar buenas decisiones (Andromo, s. f.).
+Otro aspecto que considero importante es el diseño conversacional. Google Developers (2023) lo describe como una disciplina que integra diseño de interfaz de voz, interacción, diseño visual, movimiento, audio y escritura UX. Entre sus temas aparecen la identificación de usuarios, la creación de una persona, la redacción de conversaciones, el diseño para múltiples dispositivos, la guía de estilo, los componentes conversacionales, el manejo de errores y los componentes visuales. Estos elementos tienen un rol directo en la experiencia, porque una aplicación debe anticipar cómo se comunica el usuario, qué necesita y cómo recuperarlo cuando ocurre un error. Además, el diseño conversacional no consiste simplemente en agregar voz a una interfaz gráfica, sino en estructurar el flujo y la lógica de la interacción (Google Developers, 2023).
+El ejemplo de Interactive Canvas refuerza esta idea al combinar una aplicación web, una acción conversacional y un webhook para responder a entradas de voz, texto o interacción táctil (Google Codelabs, s. f.). Para mí, esto demuestra que el diseño moderno es multimodal y debe adaptarse a diferentes formas de interacción.
+Finalmente, considero que una buena aplicación también depende del entorno tecnológico que la sostiene. Hu (2014) destaca la necesidad de colaboración, estandarización y sinergia entre dispositivos, redes y nube. Por ello, entiendo el diseño de aplicaciones como un proceso integral: no basta con que una app sea visualmente atractiva; debe ser útil, accesible, coherente, técnicamente viable y funcionar dentro de una infraestructura digital confiable.
+
+
+Referencias
+Abajo, L. (2018, 9 de marzo). Piensa como un diseñador UX/UI: Super guía para el diseño de aplicaciones. Mobivery.
+https://mobivery.com/super-guia-para-el-diseno-de-apps/
+Andromo. (s. f.). Herramientas y plataforma para el diseño y desarrollo de aplicaciones.
+https://www.andromo.com/es/blog/tools-for-app-design/
+Google Codelabs. (s. f.). Cómo crear una acción de Interactive Canvas para Asistente de Google con Actions Builder. Google for Developers.
+https://codelabs.developers.google.com/codelabs/builder-canvas?hl=es-419#0
+Google Developers. (2023, 16 de mayo). Te damos la bienvenida al diseño de conversaciones. Google for Developers.
+https://developers.google.com/assistant/conversation-design/welcome?hl=es-419
+Google Developers. (2023, 16 de mayo). ¿Qué es el diseño de conversaciones? Google for Developers.
+https://developers.google.com/assistant/conversation-design/what-is-conversation-design?hl=es-419
+Hu, K. (2014, 1 de mayo). Tres maneras de construir una mejor infraestructura digital. Foro Económico Mundial.
+https://es.weforum.org/agenda/2014/05/tres-maneras-de-construir-una-mejor-infraestructura-digital/
